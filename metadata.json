@@ -1,0 +1,6 @@
+{
+  "name": "Amax 3D Technologies",
+  "description": "Industrial 3D printing, precision plant scale models, and hands-on UAV engineering training and turnkey lab commissioning for India's PSUs, defense forces, enterprises, and academic institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
